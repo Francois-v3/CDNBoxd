@@ -1,4 +1,4 @@
-/var/log/cdnboxd.log {
+/var/log/cdnboxd.log /var/log/cdnboxd/cdnboxd.log{
     daily
     rotate 7
     missingok
